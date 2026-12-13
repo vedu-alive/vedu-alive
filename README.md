@@ -16,7 +16,7 @@
 
 ## 🧑‍💻 About me
 
-- 💼 **Full-stack software engineer** building production web apps with React, Next.js, Node.js and TypeScript.
+- 💼 **Software engineer** building production web apps with React, Next.js, Node.js and TypeScript.
 - 🏗️ I've worked on enterprise dashboards, custom form builders, reusable UI component libraries and real-time monitoring tools.
 - 🤖 Currently going deep on **AI agents**: LangGraph, RAG, tool calling, MCP, guardrails and voice.
 - 🎓 Certified: **Microsoft Azure Fundamentals (AZ-900)** and **Professional Scrum Developer I**.
