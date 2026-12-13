@@ -64,7 +64,6 @@ A voice-enabled AI agent: chat over PDFs (RAG), live tools, MCP servers, image g
 `LangGraph` `Gemini` `RAG` `MCP` `Groq` `Streamlit`
 
 [![Live demo](https://img.shields.io/badge/▶%20Live%20demo-FF4B4B?style=flat-square)](https://vedansh-llm-chatbot.streamlit.app/) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/vedu-alive/llm-chatbot)
-
 </td>
 
 <td width="50%" valign="top">
@@ -74,7 +73,7 @@ A Spotify-style music streaming app with real-time playback, **live chat and "no
 
 `React` `TypeScript` `Express` `MongoDB` `Socket.io` `Clerk` `Cloudinary`
 
-[![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/vedu-alive/vibe-music)
+[![Live demo](https://img.shields.io/badge/▶%20Live%20demo-000000?style=flat-square&logo=vercel)](https://vibe-music-1smc.onrender.com/) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/vedu-alive/vibe-music)
 
 </td>
 </tr>
