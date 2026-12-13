@@ -66,18 +66,7 @@ A voice-enabled AI agent: chat over PDFs (RAG), live tools, MCP servers, image g
 [![Live demo](https://img.shields.io/badge/▶%20Live%20demo-FF4B4B?style=flat-square)](https://vedansh-llm-chatbot.streamlit.app/) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/vedu-alive/llm-chatbot)
 
 </td>
-<td width="50%" valign="top">
 
-### 🛍️ [Himkeshar · E-commerce store](https://github.com/vedu-alive/e-comm)
-A full-stack storefront for an Ayurvedic hair-care brand, with a product catalog, cart, JWT auth and an admin dashboard with charts.
-
-`Next.js` `TypeScript` `MongoDB` `Zustand` `Zod` `shadcn/ui`
-
-[![Live demo](https://img.shields.io/badge/▶%20Live%20demo-000000?style=flat-square&logo=vercel)](https://e-comm-ten-kappa.vercel.app) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/vedu-alive/e-comm)
-
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎵 [Vibe Music](https://github.com/vedu-alive/vibe-music)
@@ -88,6 +77,19 @@ A Spotify-style music streaming app with real-time playback, **live chat and "no
 [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/vedu-alive/vibe-music)
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛍️ [Himkeshar · E-commerce store](https://github.com/vedu-alive/e-comm)
+A full-stack storefront for an Ayurvedic hair-care brand, with a product catalog, cart, JWT auth and an admin dashboard with charts.
+
+`Next.js` `TypeScript` `MongoDB` `Zustand` `Zod` `shadcn/ui`
+
+[![Live demo](https://img.shields.io/badge/▶%20Live%20demo-000000?style=flat-square&logo=vercel)](https://e-comm-ten-kappa.vercel.app) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/vedu-alive/e-comm)
+
+</td>
+
 <td width="50%" valign="top">
 
 ### 🔐 [ARBAC · Role-based access control](https://github.com/vedu-alive/ARBAC)
